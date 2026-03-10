@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avira Spa | أفيرا سبا - مساج منزلي بجدة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #c9a27e;
+            --dark-color: #1a1a1a;
+            --accent-green: #25D366;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Cairo', sans-serif; }
+        html { scroll-behavior: smooth; }
+        body { background: #fdfdfd; color: #333; line-height: 1.6; }
+
+        /* NAV */
+        nav {
+            background: rgba(26, 26, 26, 0.98);
+            padding: 15px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        .logo { color: var(--primary-color); font-size: 24px; font-weight: 700; text-decoration: none; }
+        nav a { color: white; text-decoration: none; font-size: 14px; border: 1px solid var(--primary-color); padding: 5px 15px; border-radius: 20px; transition: 0.3s; }
+        nav a:hover { background: var(--primary-color); }
+
+        /* HERO */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url("https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&q=80");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+        .hero h1 { font-size: clamp(32px, 5vw, 55px); margin-bottom: 15px; }
+        
+        .price-hero {
+            font-size: 45px;
+            color: var(--primary-color);
+            font-weight: 800;
+            display: block;
+            margin-bottom: 20px;
+        }
+
+        .home-service-badge {
+            background: rgba(201, 162, 126, 0.2);
+            border: 1px solid var(--primary-color);
+            padding: 8px 25px;
+            border-radius: 50px;
+            display: inline-block;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        /* SECTIONS */
+        section { padding: 80px 10%; text-align: center; }
+        
+        .info-card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            margin-top: -100px;
+            position: relative;
+            z-index: 10;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 50px;
+        }
+        
+        .service-item {
+            background: #fff;
+            padding: 30px;
+            border-radius: 15px;
+            border-bottom: 4px solid var(--primary-color);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+        }
+
+        .service-item h3 { margin-bottom: 10px; }
+        .service-item .price { font-size: 24px; color: var(--primary-color); font-weight: bold; }
+
+        /* WHATSAPP BUTTON */
+        .whatsapp-btn {
+            background: var(--accent-green);
+            color: white;
+            padding: 18px 45px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 22px;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            margin-top: 30px;
+            transition: 0.3s;
+            box-shadow: 0 10px 20px rgba(37, 211, 102, 0.2);
+        }
+        .whatsapp-btn:hover { transform: translateY(-3px); box-shadow: 0 15px 25px rgba(37, 211, 102, 0.3); }
+
+        footer { background: var(--dark-color); color: #888; padding: 40px; margin-top: 50px; }
+
+        @media (max-width: 600px) {
+            section { padding: 60px 5%; }
+            .info-card { margin-top: -50px; padding: 25px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo">Avira Spa</a>
+        <a href="#booking">اطلب الآن</a>
+    </nav>
+
+    <section class="hero">
+        <div>
+            <div class="home-service-badge">🏠 خدمة زيارات منزلية فقط</div>
+            <h1>مساجك الاحترافي في منزلك</h1>
+            <p>نصلكم بجميع أحياء جدة مع كامل التجهيزات الفندقية</p>
+            <span class="price-hero">149 ريال فقط</span>
+            <a href="#booking" style="color: white; font-weight: bold; text-decoration: none; border-bottom: 2px solid var(--primary-color);">اضغط لطلب الجلسة</a>
+        </div>
+    </section>
+
+    <section id="features">
+        <div class="info-card">
+            <h2 style="margin-bottom: 15px;">استرخِ وأنت في مكانك</h2>
+            <p>خبراء المساج لدينا يصلون إليك في منزلك أو مقر سكنك مع كافة الزيوت والمعدات اللازمة لضمان أقصى درجات الراحة والخصوصية.</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-item">
+                <h3>مساج استرخائي</h3>
+                <p>جلسة منزلية هادئة</p>
+                <div class="price">149 ريال</div>
+            </div>
+            <div class="service-item">
+                <h3>مساج علاجي</h3>
+                <p>تركيز على نقاط الألم</p>
+                <div class="price">149 ريال</div>
+            </div>
+            <div class="service-item">
+                <h3>مساج سويدي</h3>
+                <p>تجديد طاقة الجسم</p>
+                <div class="price">149 ريال</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" style="background: #f4f4f4;">
+        <h2>جاهزون لخدمتك</h2>
+        <p>نغطي جميع أحياء مدينة جدة</p>
+        
+        <a class="whatsapp-btn" href="https://wa.me/966551980906">
+            <span>اطلب الخدمة عبر واتساب</span>
+        </a>
+        <p style="margin-top: 25px; font-size: 14px; color: #777;">* السعر موحد ويشمل تكاليف الانتقال والزيارة</p>
+    </section>
+
+    <section id="location">
+        <h3>📍 نطاق الخدمة</h3>
+        <p>جدة - المملكة العربية السعودية</p>
+        <p style="color: var(--primary-color); margin-top: 10px;">(خدمة زيارات منزلية وفندقية فقط)</p>
+    </section>
+
+    <footer>
+        <p>Avira Spa - أفيرا سبا جدة</p>
+        <p style="margin-top: 10px; font-size: 13px;">تنبيه: جميع خدماتنا مقدمة في موقع العميل (منزلي) ولا يوجد فرع لاستقبال الزوار.</p>
+        <p style="margin-top: 20px;">© 2026 جميع الحقوق محفوظة</p>
+    </footer>
+
+</body>
+</html>
